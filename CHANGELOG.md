@@ -1,5 +1,5 @@
 ## 3.0.1
-  - Security: pinned transitive Java dependencies (jackson, netty, zstd-jni, guava, wire, kafka-clients, org.json, lz4-java, snappy-java) to patched versions
+  - Security: pinned transitive Java dependencies (jackson, netty, zstd-jni, guava, wire, classgraph, kafka-clients, org.json, lz4-java, snappy-java) to patched versions
 
 ## 3.0.0
   - Migrated to Kinesis Client Library `2.7.3` (`software.amazon.kinesis`), built on the AWS SDK for Java v2 [#111](https://github.com/logstash-plugins/logstash-input-kinesis/pull/111)
