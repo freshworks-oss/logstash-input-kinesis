@@ -37,7 +37,7 @@ Gem::Specification.new do |spec|
   spec.requirements << "jar 'com.squareup.wire:wire-compiler', '7.2.2'"
   spec.requirements << "jar 'com.squareup.wire:wire-kotlin-generator', '7.2.2'"
   spec.requirements << "jar 'com.squareup.wire:wire-swift-generator', '7.2.2'"
-  spec.requirements << "jar 'org.apache.kafka:kafka-clients', '3.9.2'"
+  spec.requirements << "jar 'org.apache.kafka:kafka-clients', '4.4.0'"
   spec.requirements << "jar 'org.json:json', '20260719'"
   spec.requirements << "jar 'at.yawk.lz4:lz4-java', '1.12.1'"
   spec.requirements << "jar 'org.xerial.snappy:snappy-java', '1.1.10.13'"
